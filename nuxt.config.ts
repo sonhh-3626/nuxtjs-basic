@@ -16,4 +16,9 @@ export default defineNuxtConfig({
     defaultLocale: 'vi',
     strategy: 'no_prefix'
   },
+  runtimeConfig: {
+    public: {
+      serverUrl: '',
+    }
+  }
 })

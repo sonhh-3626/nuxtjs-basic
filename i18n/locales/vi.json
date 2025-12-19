@@ -1,3 +1,7 @@
 {
-  "welcome": "Chào mừng đến với nuxt web"
+  "hello": "Chào bạn. Chào mừng đến với ",
+  "slogan": "Đừng tìm kiếm một món đồ — hãy tìm thấy nó.",
+  "haveNoProduct": "Xin lỗi, chúng tôi không thể tìm thấy bất kỳ kết quả nào cho truy vấn của bạn!",
+  "tryResetFilters": "Hãy thử đặt lại các bộ lọc bạn đã áp dụng.",
+  "clearFilter": "Xóa bộ lọc"
 }

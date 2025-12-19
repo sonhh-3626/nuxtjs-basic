@@ -1,3 +1,7 @@
 {
-  "welcome": "Hello, welcome to my nuxt web"
+  "hello": "Hi there. Welcome to ",
+  "slogan": "Stop looking for an item — find it.",
+  "haveNoProduct": "Sorry, we can't find any matches to your query!",
+  "tryResetFilters": "Please try another query.",
+  "clearFilter": "Clear filter"
 }
