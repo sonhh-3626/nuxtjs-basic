@@ -18,7 +18,7 @@ export default defineNuxtConfig({
   },
   runtimeConfig: {
     public: {
-      serverUrl: '',
+      serverUrl: process.env.NUXT_PUBLIC_SERVER_URL,
     }
   }
 })

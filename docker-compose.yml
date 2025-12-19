@@ -1,0 +1,16 @@
+services:
+  nuxt:
+    build: .
+    container_name: nuxt-app
+    ports:
+      - "3000:3000"
+    environment:
+      NUXT_PUBLIC_SERVER_URL: http://json-server:3001
+    depends_on:
+      - json-server
+
+  json-server:
+    build: ./docker/json-server
+    container_name: json-server
+    ports:
+      - "3001:3001"
